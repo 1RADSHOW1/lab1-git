@@ -15,8 +15,7 @@ double displacement(double v0, double a, double t) {
 }
 // ===== Главная функция: меню =====
 int main() {
-	SetConsoleOutputCP(CP_UTF8);
-	setlocale(LC_ALL, ".UTF-8");
+	SetConsoleOutputCP(65001);
 	int choice;
 	double v0, t, a;
 	do {
