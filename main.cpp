@@ -15,7 +15,7 @@ double displacement(double v0, double a, double t) {
 }
 // ===== Главная функция: меню =====
 int main() {
-	SetConsoleOutputCP(65001);
+	SetConsoleOutputCP(65001);	
 	int choice;
 	double v0, t, a;
 	do {
@@ -27,14 +27,14 @@ int main() {
 		cin >> choice;
 		switch (choice) {
 		case 1:
-			cout << "Введите начальную скорость v0, ускорение a, время t: ";
+			cout << "Введите начальную скорость v0(м/с), ускорение a(м/с^2), время t(с): ";
 			cin >> v0 >> a >> t;
-			cout << "Скорость окончательная = " << finalSpeed(v0,a,t) << "\n";
+			cout << "Скорость окончательная = " << finalSpeed(v0,a,t) << "м/c\n";
 			break;
 		case 2:
-			cout << "Введите начальную скорость v0, ускорение a, время t: ";
+			cout << "Введите начальную скорость v0(м/с), ускорение a(м/с^2), время t(с): ";
 			cin >> v0 >> a >> t;
-			cout << "Путь = " << displacement(v0, a, t) << "\n";
+			cout << "Путь = " << displacement(v0, a, t) << "м\n";
 			break;
 		case 0:
 			cout << "Работа завершена.\n";
